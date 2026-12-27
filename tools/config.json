@@ -1,0 +1,33 @@
+{
+ "n": 4872,
+ "name": "Textile Printing Chronicler",
+ "function": "textile printing chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#70d6ff",
+ "layout": "vitrine",
+ "port": 48720,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (printed fabric projects)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"24\" width=\"64\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"44\" r=\"8\" fill=\"#70d6ff\"/><circle cx=\"74\" cy=\"66\" r=\"10\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"5\"/><path d=\"M36 78 q10 -14 24 -6\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
